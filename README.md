@@ -7,10 +7,10 @@
 **A community of developers, designers & entrepreneurs at IIT Madras<br>building real products powered by Claude.**
 
 [![Live site](https://img.shields.io/badge/Live-iitm.claudebuilders.club-D97757?style=for-the-badge)](https://iitm.claudebuilders.club/)
-[![Join the club](https://img.shields.io/badge/Join-Express%20interest-8B9A6B?style=for-the-badge)](https://www.jotform.com/253555944387168)
+[![Join the club](https://img.shields.io/badge/Join-Express%20interest-8B9A6B?style=for-the-badge)](https://form.jotform.com/263405023892152)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1A1A1A?style=for-the-badge)](LICENSE)
 
-[**Visit the site**](https://iitm.claudebuilders.club/) · [**Join the club**](https://www.jotform.com/253555944387168) · [**Report an issue**](https://github.com/23f3001874/claude-builder-club/issues)
+[**Visit the site**](https://iitm.claudebuilders.club/) · [**Join the club**](https://form.jotform.com/263405023892152) · [**Report an issue**](https://github.com/23f3001874/claude-builder-club/issues)
 
 <br>
 
@@ -32,7 +32,7 @@ Claude Builder Club is a student community at IIT Madras for anyone who wants to
 
 **Member perks:** 3 months of Claude Pro, Claude developer credits, hackathon bonuses, and exclusive swag.
 
-👉 **Want in?** Fill out the [interest form](https://www.jotform.com/253555944387168) and we'll reach out before the next session.
+👉 **Want in?** Fill out the [interest form](https://form.jotform.com/263405023892152) and we'll reach out before the next session.
 
 ---
 
